@@ -1,0 +1,23 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Hasil ekspor laporan dari aplikasi
+NETCHECK_Report_*.txt
+
+# Berkas editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Arsip rekaman video (jangan disimpan di repository)
+*.mp4
+*.mov
+*.mkv
