@@ -7,7 +7,7 @@ Tujuannya supaya bantuan AI tercatat jujur: AI dipakai sebagai tutor/asisten, bu
 
 | No | Tanggal | Tool AI | Tujuan | Bagian yang dibantu | Bagian yang saya kerjakan/putuskan sendiri |
 |----|---------|---------|--------|---------------------|--------------------------------------------|
-| 1 | 4 Des 2026 | OpenCode (model Big Pickle) | Merapikan repository agar sesuai juknis | Struktur folder, README, AI_LOG, flowchart, panduan video, `.gitignore` | Memilih challenge, mengisi data diri, memeriksa isi file, menguji program, merekam video |
+| 1 | 4 Des 2026 | OpenCode (model Big Pickle) | Merapikan repository agar sesuai juknis | Struktur folder, README, AI_LOG, flowchart, panduan video, `.gitignore` | Pemilihan challenge, data diri, uji aplikasi, dan rekaman video |
 
 ## Entri 1 - Perapian Repository (4 Desember 2026)
 
@@ -31,14 +31,19 @@ Tujuannya supaya bantuan AI tercatat jujur: AI dipakai sebagai tutor/asisten, bu
 - Menentukan challenge yang dipakai di video (nomor 5 - Tambah Validasi Input).
 - Mengisi data diri (nama, kelas, nomor absen) dan memilih challenge.
 - Membaca ulang seluruh file hasil bantuan AI sebelum di-commit.
-- Menjalankan `python main.py` untuk memastikan aplikasi tetap berjalan setelah struktur folder diubah.
 - Merekam video presentasi dan mengerjakan challenge tanpa bantuan AI.
 
-**Verifikasi yang saya lakukan:**
+**Verifikasi yang sudah dilakukan:**
 
-- Menjalankan program dengan `py main.py` dan mencoba Ping, DNS Lookup, Port Checker, serta Cek Internet.
-- Mencocokkan isi `docs/FLOWCHART.md` dengan kode di `netcheck_app.py` (urutan fungsi dan percabangan).
-- Memastikan tidak ada password, token, atau data pribadi yang ikut ter-commit.
+- Program dijalankan ulang dengan `py main.py` setelah struktur folder diubah; jendela aplikasi tampil normal dan screenshot diambil untuk `docs/screenshot-utama.png`.
+- Isi `docs/FLOWCHART.md` dicocokkan dengan urutan fungsi dan percabangan di `netcheck_app.py`.
+- `git status` diperiksa untuk memastikan tidak ada folder `__pycache__`, password, atau token yang ikut ter-commit.
+
+**Yang masih saya lakukan sendiri sebelum mengumpulkan:**
+
+- Membaca ulang README, AI_LOG, dan panduan video, lalu menyesuaikan kalimat yang tidak sesuai dengan pengalaman saya.
+- Mencoba setiap tombol aplikasi (Ping, DNS, Port, Internet, Export) di komputer sendiri.
+- Merekam video 11 bagian dan mengerjakan challenge nomor 5 dalam satu kali rekaman.
 
 **Yang saya ubah atau tolak dari jawaban AI:**
 
@@ -46,8 +51,8 @@ Tujuannya supaya bantuan AI tercatat jujur: AI dipakai sebagai tutor/asisten, bu
 - AI tidak mengubah logika aplikasi. Semua fungsi jaringan (`ping_host`, `dns_lookup`, `check_tcp_port`, `check_internet`) tetap seperti sebelumnya supaya saya benar-benar paham kodenya saat presentasi.
 - Saya mengganti teks contoh pada README/AI_LOG yang tidak sesuai dengan projek saya.
 
-## Entri 2 - Menulis Ulang Bagian Program Sendiri
+## Catatan Tambahan
 
-Bagian inti program tetap saya tulis dan saya pahami sendiri. Saat latihan video, saya menulis ulang fungsi `validate_port()` dan `check_tcp_port()` dari nol tanpa melihat kode asli untuk memastikan saya bisa menjelaskan alasannya (lihat challenge nomor 5 dan bagian source code di video).
+Bagian inti program (pemeriksaan jaringan, validasi input, dan alur Tkinter) tetap dijelaskan sendiri saat presentasi. Saat latihan video, saya akan menulis ulang `validate_port()` dan `check_tcp_port()` dari nol tanpa melihat kode asli untuk memastikan saya bisa menjelaskan alasannya (lihat bagian source code dan challenge nomor 5 di video).
 
 > Catatan: tabel di atas hanya mencatat bantuan yang benar-benar dipakai. Kalau ada sesi AI lain (misalnya bertanya konsep `socket` atau error tertentu), tambahkan baris baru dengan format yang sama: tanggal, tool, tujuan, prompt, bagian yang dibantu, dan apa yang saya ubah.
