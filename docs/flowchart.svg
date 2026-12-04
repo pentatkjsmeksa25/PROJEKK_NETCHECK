@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1830" viewBox="0 0 1180 1830" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1180" height="1830" fill="#f8fafc"/>
+
+  <!-- Legenda -->
+  <g font-size="14" fill="#334155">
+    <text x="24" y="42" font-size="15" font-weight="700">KETERANGAN</text>
+    <rect x="24" y="56" width="26" height="18" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="60" y="70">Proses / langkah program</text>
+    <rect x="24" y="82" width="26" height="18" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="60" y="96">Keputusan (if/else)</text>
+    <rect x="24" y="108" width="26" height="18" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="60" y="122">Mulai / selesai</text>
+  </g>
+
+  <!-- Garis alur utama -->
+  <g stroke="#334155" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+    <path d="M590 81 V120"/>
+    <path d="M590 192 V230"/>
+    <path d="M590 302 V340"/>
+    <path d="M590 402 V445"/>
+    <path d="M590 509 V545"/>
+    <path d="M590 685 V720"/>
+    <path d="M590 784 V820"/>
+    <path d="M590 970 V1005"/>
+    <path d="M590 1145 V1180"/>
+    <path d="M590 1244 V1275"/>
+    <path d="M590 1347 V1380"/>
+    <path d="M590 1530 V1565"/>
+    <path d="M590 1629 V1660"/>
+  </g>
+
+  <!-- Cabang -->
+  <g stroke="#334155" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+    <!-- Tutup jendela -->
+    <path d="M440 615 H230"/>
+    <!-- Input tidak valid -->
+    <path d="M750 895 H830"/>
+    <!-- Sedang sibuk -->
+    <path d="M740 1075 H820"/>
+    <!-- Gagal -->
+    <path d="M750 1455 H820"/>
+    <!-- Gagal -> kembali ke tampilan hasil -->
+    <path d="M970 1490 V1597 H860"/>
+    <!-- Gabungan jalur kembali ke mainloop -->
+    <path d="M1100 895 H1155"/>
+    <path d="M1120 1075 H1155"/>
+    <path d="M860 1690 H1155"/>
+    <path d="M1155 1690 V477 H860"/>
+  </g>
+
+  <!-- START -->
+  <rect x="470" y="25" width="240" height="56" rx="28" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+  <text x="590" y="60" text-anchor="middle" font-size="19" font-weight="700" fill="#14532d">MULAI</text>
+
+  <!-- A -->
+  <rect x="320" y="120" width="540" height="72" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">main.py → main()</text>
+  <text x="590" y="174" text-anchor="middle" font-size="16" fill="#0f172a">membuat root Tkinter, lalu menjalankan NetCheckApp(root)</text>
+
+  <!-- B -->
+  <rect x="320" y="230" width="540" height="72" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="258" text-anchor="middle" font-size="16" fill="#0f172a">Bangun UI: header, overview perangkat,</text>
+  <text x="590" y="284" text-anchor="middle" font-size="16" fill="#0f172a">tools diagnostik, dan konsol hasil</text>
+
+  <!-- C -->
+  <rect x="320" y="340" width="540" height="62" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="367" text-anchor="middle" font-size="16" fill="#0f172a">refresh_local_info() → get_local_network_info()</text>
+  <text x="590" y="389" text-anchor="middle" font-size="15" fill="#334155">ambil hostname, IP lokal, dan IPv6</text>
+
+  <!-- D -->
+  <rect x="320" y="445" width="540" height="64" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="472" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">root.mainloop()</text>
+  <text x="590" y="495" text-anchor="middle" font-size="15" fill="#334155">menunggu aksi pengguna (perulangan event)</text>
+
+  <!-- E: ada aksi? -->
+  <polygon points="590,545 740,615 590,685 440,615" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="590" y="611" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Ada aksi</text>
+  <text x="590" y="634" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">pengguna?</text>
+
+  <!-- END -->
+  <rect x="20" y="580" width="210" height="70" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+  <text x="125" y="611" text-anchor="middle" font-size="18" font-weight="700" fill="#14532d">SELESAI</text>
+  <text x="125" y="633" text-anchor="middle" font-size="13" fill="#14532d">mainloop berhenti</text>
+
+  <!-- F -->
+  <rect x="320" y="720" width="540" height="64" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="747" text-anchor="middle" font-size="16" fill="#0f172a">Ambil input host/port, lalu validasi</text>
+  <text x="590" y="769" text-anchor="middle" font-size="15" fill="#334155">validate_host() / validate_port()</text>
+
+  <!-- G: valid? -->
+  <polygon points="590,820 750,895 590,970 430,895" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="590" y="891" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Input valid?</text>
+  <text x="590" y="914" text-anchor="middle" font-size="14" fill="#334155">host &amp; port</text>
+
+  <!-- H -->
+  <rect x="830" y="860" width="270" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="965" y="888" text-anchor="middle" font-size="15" fill="#7f1d1d">messagebox: input tidak valid,</text>
+  <text x="965" y="910" text-anchor="middle" font-size="15" fill="#7f1d1d">aksi dibatalkan</text>
+
+  <!-- I: sibuk? -->
+  <polygon points="590,1005 740,1075 590,1145 440,1075" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="590" y="1071" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">busy?</text>
+  <text x="590" y="1094" text-anchor="middle" font-size="14" fill="#334155">sedang memeriksa?</text>
+
+  <!-- J -->
+  <rect x="820" y="1040" width="300" height="70" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="970" y="1068" text-anchor="middle" font-size="15" fill="#0f172a">log: tunggu pemeriksaan</text>
+  <text x="970" y="1090" text-anchor="middle" font-size="15" fill="#0f172a">sebelumnya selesai</text>
+
+  <!-- K -->
+  <rect x="320" y="1180" width="540" height="64" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="1207" text-anchor="middle" font-size="16" fill="#0f172a">set busy = True, nonaktifkan tombol,</text>
+  <text x="590" y="1229" text-anchor="middle" font-size="16" fill="#0f172a">status “SEDANG MEMERIKSA…”</text>
+
+  <!-- L -->
+  <rect x="300" y="1275" width="580" height="72" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="1303" text-anchor="middle" font-size="16" fill="#0f172a">worker() dijalankan di thread terpisah:</text>
+  <text x="590" y="1329" text-anchor="middle" font-size="14" fill="#0f172a">ping_host / dns_lookup / check_tcp_port / check_internet</text>
+
+  <!-- M: berhasil? -->
+  <polygon points="590,1380 750,1455 590,1530 430,1455" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>
+  <text x="590" y="1451" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Berhasil?</text>
+  <text x="590" y="1474" text-anchor="middle" font-size="14" fill="#334155">tidak ada exception</text>
+
+  <!-- N -->
+  <rect x="820" y="1420" width="300" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="970" y="1448" text-anchor="middle" font-size="15" fill="#7f1d1d">log ERROR, status gagal,</text>
+  <text x="970" y="1470" text-anchor="middle" font-size="15" fill="#7f1d1d">tombol diaktifkan lagi</text>
+
+  <!-- P -->
+  <rect x="320" y="1565" width="540" height="64" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="1592" text-anchor="middle" font-size="16" fill="#0f172a">root.after(): kembali ke UI, aktifkan tombol,</text>
+  <text x="590" y="1614" text-anchor="middle" font-size="16" fill="#0f172a">tampilkan hasil di konsol</text>
+
+  <!-- Q -->
+  <rect x="320" y="1660" width="540" height="60" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="590" y="1685" text-anchor="middle" font-size="16" fill="#0f172a">Hasil masuk ke history (list) + konsol</text>
+  <text x="590" y="1707" text-anchor="middle" font-size="14" fill="#334155">status sukses / gagal diperbarui</text>
+
+  <!-- Label cabang -->
+  <g font-size="14" fill="#475569" font-weight="600">
+    <text x="235" y="605">Tutup jendela</text>
+    <text x="600" y="707">Ping / DNS / Port / Internet / Export / Clear</text>
+    <text x="762" y="886">Tidak</text>
+    <text x="600" y="988">Ya</text>
+    <text x="750" y="1066">Ya</text>
+    <text x="600" y="1165">Tidak</text>
+    <text x="762" y="1446">Tidak</text>
+    <text x="600" y="1548">Ya</text>
+    <text x="1030" y="1718">kembali menunggu aksi</text>
+  </g>
+
+  <text x="590" y="1800" text-anchor="middle" font-size="16" fill="#334155">NETCHECK PRO - Alur Program (main.py → NetCheckApp → network_utils → kembali ke mainloop)</text>
+</svg>
